@@ -2,7 +2,7 @@
 해당 API를 사용하기 위해서 아래의 본 서버의 API를 이용해주세요.
 
 <pre>
-https://rankr.narin.us
+https://api.rankr.narin.us
 </pre>
 
 ## RANK API (prefix : /rank)
